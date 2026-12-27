@@ -1,0 +1,30 @@
+{
+  "item": {
+    "id": "com.kubi.eat",
+    "restype": "quick_app",
+    "name": "今天吃什么",
+    "description": "宣传语：选择困难？交给手环。",
+    "preview": [
+      "media/preview_1.png",
+      "media/preview_2.png",
+      "media/preview_3.png"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/cover_3x2.webp",
+    "author": [
+      {
+        "name": "cheng_1115",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb9p": {
+      "version": "1.0",
+      "file_name": "downloads/com.kubi.eat.release.1.0.rpk",
+      "versionCode": 1
+    }
+  },
+  "ext": {}
+}
